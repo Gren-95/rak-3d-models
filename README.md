@@ -1,6 +1,6 @@
 # RAK 3D models
 
-3D modelling work from my time at RAK, starting in December 2022. It begins with a single LEGO brick in Tinkercad, moves through furniture and a castle in SketchUp, and ends with a Renault FT tank in Blender.
+3D modelling work from my second year at RAK, starting in December 2022. It begins with a single LEGO brick in Tinkercad, moves through furniture and a castle in SketchUp, and ends with a Renault FT tank in Blender.
 
 ![Renault FT tank, front view](tank/front.png)
 
