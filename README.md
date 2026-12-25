@@ -23,7 +23,9 @@ A French light tank from the First World War, with individual track links, rivet
 
 ![Renault FT tank, rear view](tank/rear.png)
 
-The file was saved in Blender 3.5. It refers to a blueprint image, `tank.png`, that is not included here. The model itself is complete without it.
+The camouflage, worn steel, wood and rust are procedural materials, so there are no texture files to download. They were added in 2026; the untextured original is in the first commit. Use the Cycles renderer to see the paint wear and dirt as shown here.
+
+The file was saved in Blender 3.6. It refers to a blueprint image, `tank.png`, that is not included here. The model itself is complete without it.
 
 ## Castle
 
